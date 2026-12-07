@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class NiveauTitreGrasUITests: XCTestCase {
+final class LevelTitleBoldUITests: XCTestCase {
 
     private let timeout: TimeInterval = 10
     private let titleIdentifier = "levelSelectionSubtitle"
@@ -27,7 +27,7 @@ final class NiveauTitreGrasUITests: XCTestCase {
         return app
     }
 
-    func testTitreChoisisTonNiveauAffiche() {
+    func testChooseYourLevelTitleIsShown() {
         let app = launchLevelSelection()
 
         let title = app.descendants(matching: .any)[titleIdentifier]
@@ -35,7 +35,7 @@ final class NiveauTitreGrasUITests: XCTestCase {
         XCTAssertTrue(title.exists)
         XCTAssertEqual(title.label, expectedTitle)
 
-        AITaskerCapture.captureScreen(nodeId: "ChoixNiveau", action: "Écran affiché avec le titre en gras")
+        AITaskerCapture.captureScreen(nodeId: "LevelChoice", action: "Écran affiché avec le titre en gras")
     }
 
 }

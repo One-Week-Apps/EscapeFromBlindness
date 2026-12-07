@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class ReglagesLienVoiceOverUITests: XCTestCase {
+final class SettingsVoiceOverLinkUITests: XCTestCase {
 
     private let timeout: TimeInterval = 10
     private let boutonReglagesIdentifier = "activationVoiceOver.ouvrirReglages"
@@ -15,7 +15,7 @@ final class ReglagesLienVoiceOverUITests: XCTestCase {
         continueAfterFailure = false
     }
 
-    func testOuvrirLesReglagesDepuisVoiceOver() {
+    func testOpeningTheSettingsFromVoiceOver() {
         let app = XCUIApplication()
         // `-UITestActivationVoiceOver` opens the screen explaining how to turn VoiceOver on directly.
         app.launchArguments = ["-UITestActivationVoiceOver", "-AppleLanguages", "(fr)", "-AppleLocale", "fr_FR"]
@@ -33,7 +33,7 @@ final class ReglagesLienVoiceOverUITests: XCTestCase {
         XCTAssertFalse(app.buttons[consignesIdentifier].exists)
         XCTAssertGreaterThan(bouton.frame.minY, consignes.frame.minY)
 
-        AITaskerCapture.captureScreen(nodeId: "Reglages", action: "lien VoiceOver visible")
+        AITaskerCapture.captureScreen(nodeId: "Settings", action: "lien VoiceOver visible")
     }
 
 }

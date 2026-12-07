@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class InstructionsRejouerHintUITests: XCTestCase {
+final class InstructionsReplayHintUITests: XCTestCase {
 
     /// Le bouton n'apparaît qu'après le défilement des 6 instructions de fin : sous `-UITestGameEnd`, la cadence est réduite (quelques ms).
     private let timeout: TimeInterval = 5
@@ -31,21 +31,21 @@ final class InstructionsRejouerHintUITests: XCTestCase {
         return app
     }
 
-    func testRejouerAUnIndiceVoiceOver() {
+    func testReplayHasAVoiceOverHint() {
         let app = launchInstructions()
 
         let replayButton = app.buttons[replayButtonIdentifier]
         XCTAssertTrue(replayButton.waitForExistence(timeout: timeout))
         XCTAssertEqual(replayButton.identifier, replayButtonIdentifier)
         XCTAssertEqual(replayButton.label, expectedLabel)
-        // XCUITest does not expose accessibilityHint: the value is covered by InstructionsRejouerHintTests.
+        // XCUITest does not expose accessibilityHint: the value is covered by InstructionsReplayHintTests.
 
         let lastParagraphElement = app.staticTexts[lastInstructionIdentifier]
         XCTAssertTrue(lastParagraphElement.waitForExistence(timeout: timeout))
         XCTAssertEqual(lastParagraphElement.label, lastParagraph)
         XCTAssertFalse(app.buttons[lastParagraph].exists)
 
-        AITaskerCapture.captureScreen(nodeId: "FinDeJeu", action: "toutes les consignes affichées, bouton Rejouer avec indice VoiceOver")
+        AITaskerCapture.captureScreen(nodeId: "GameEnd", action: "toutes les consignes affichées, bouton Rejouer avec indice VoiceOver")
     }
 
 }

@@ -6,7 +6,7 @@
 import XCTest
 @testable import EscapeFromBlindness
 
-final class InstructionsRejouerHintTests: XCTestCase {
+final class InstructionsReplayHintTests: XCTestCase {
 
     private func makeSUT() -> InstructionsViewController {
         let sut = InstructionsViewController.fromXib()

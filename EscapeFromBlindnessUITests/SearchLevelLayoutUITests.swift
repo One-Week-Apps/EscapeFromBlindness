@@ -30,7 +30,7 @@ final class SearchLevelLayoutUITests: XCTestCase {
         XCTAssertTrue(navigationBar.waitForExistence(timeout: timeout))
         let description = app.staticTexts.containing(NSPredicate(format: "label BEGINSWITH 'Tu approches'")).firstMatch
         XCTAssertTrue(description.waitForExistence(timeout: timeout))
-        AITaskerCapture.captureScreen(nodeId: "NiveauRecherche", action: "Ouverture du premier niveau du chapitre 4")
+        AITaskerCapture.captureScreen(nodeId: "SearchLevel", action: "Ouverture du premier niveau du chapitre 4")
 
         XCTAssertGreaterThanOrEqual(description.frame.minY, navigationBar.frame.maxY)
     }

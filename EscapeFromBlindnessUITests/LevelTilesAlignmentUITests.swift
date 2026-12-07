@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class NiveauxTuilesAlignementUITests: XCTestCase {
+final class LevelTilesAlignmentUITests: XCTestCase {
 
     private let timeout: TimeInterval = 10
     /// `-UITestChoixNiveau` opens the level selection directly, chapter 1 first.
@@ -72,11 +72,11 @@ final class NiveauxTuilesAlignementUITests: XCTestCase {
         XCTAssertLessThanOrEqual(rangs[0].last!.frame.maxX, fenetre.maxX, file: file, line: line)
     }
 
-    func testAlignerLesTuilesDesNiveaux() {
+    func testAligningTheLevelTiles() {
         var app = lancerNiveaux()
         XCTAssertTrue(app.cells[premiereTuileIdentifier].waitForExistence(timeout: timeout))
         verifierGrilleReguliere(in: app)
-        AITaskerCapture.captureScreen(nodeId: "Niveaux", action: "tuiles alignées")
+        AITaskerCapture.captureScreen(nodeId: "Levels", action: "tuiles alignées")
 
         // The tile side follows the number size: with larger text, the grid loses columns but stays regular.
         for taille in textesAgrandis {
@@ -84,7 +84,7 @@ final class NiveauxTuilesAlignementUITests: XCTestCase {
             app = lancerNiveaux(argumentsSupplementaires: ["-UIPreferredContentSizeCategoryName", taille])
             XCTAssertTrue(app.cells[premiereTuileIdentifier].waitForExistence(timeout: timeout))
             verifierGrilleReguliere(in: app)
-            AITaskerCapture.captureScreen(nodeId: "NiveauxTexteAgrandi", action: "tuiles alignées en texte agrandi (\(taille))")
+            AITaskerCapture.captureScreen(nodeId: "LevelsLargeText", action: "tuiles alignées en texte agrandi (\(taille))")
         }
     }
 

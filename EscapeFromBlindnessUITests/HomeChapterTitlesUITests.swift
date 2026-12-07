@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class AccueilTitresChapitreUITests: XCTestCase {
+final class HomeChapterTitlesUITests: XCTestCase {
 
     private let timeout: TimeInterval = 10
     private let firstChapterTitleIdentifier = "levelSelection.chapterTitle.1"
@@ -27,7 +27,7 @@ final class AccueilTitresChapitreUITests: XCTestCase {
         return app
     }
 
-    func testAfficherLesTitresDeChapitre() {
+    func testShowingTheChapterTitles() {
         let app = launchAccueil()
 
         let chapterTitle = app.descendants(matching: .any)[firstChapterTitleIdentifier]
@@ -35,10 +35,10 @@ final class AccueilTitresChapitreUITests: XCTestCase {
         // A single VoiceOver element: the "Chapitre 1" label and the chapter name are read together.
         XCTAssertEqual(chapterTitle.label, expectedFirstChapterLabel)
 
-        AITaskerCapture.captureScreen(nodeId: "Accueil", action: "Titres de chapitre affichés sur deux niveaux")
+        AITaskerCapture.captureScreen(nodeId: "Home", action: "Titres de chapitre affichés sur deux niveaux")
     }
 
-    func testAfficherLesTitresDeChapitreTexteAgrandi() {
+    func testShowingTheChapterTitlesWithLargeText() {
         // Standard size reference: title height when the name fits on one line.
         let standardApp = launchAccueil()
         let standardTitle = standardApp.descendants(matching: .any)[firstChapterTitleIdentifier]
@@ -59,7 +59,7 @@ final class AccueilTitresChapitreUITests: XCTestCase {
         XCTAssertGreaterThan(chapterTitle.frame.height, hauteurStandard,
                              "La hauteur du titre en XXXL doit dépasser la hauteur standard")
 
-        AITaskerCapture.captureScreen(nodeId: "AccueilTexteAgrandi", action: "Titres de chapitre au Dynamic Type maximal")
+        AITaskerCapture.captureScreen(nodeId: "HomeLargeText", action: "Titres de chapitre au Dynamic Type maximal")
 
         app.terminate()
         let xlApp = launchAccueil(extraArguments: [
@@ -70,7 +70,7 @@ final class AccueilTitresChapitreUITests: XCTestCase {
         XCTAssertTrue(xlTitle.waitForExistence(timeout: timeout))
         XCTAssertEqual(xlTitle.label, expectedFirstChapterLabel)
 
-        AITaskerCapture.captureScreen(nodeId: "AccueilTexteAgrandiXL", action: "Titres de chapitre en taille XL")
+        AITaskerCapture.captureScreen(nodeId: "HomeLargeTextXL", action: "Titres de chapitre en taille XL")
     }
 
 }

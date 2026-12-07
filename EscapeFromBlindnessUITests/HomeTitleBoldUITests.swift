@@ -27,7 +27,7 @@ final class HomeTitleBoldUITests: XCTestCase {
         return app
     }
 
-    func testAfficherLeTitreDeLAccueilEnGras() {
+    func testShowingTheHomeTitleInBold() {
         let app = launchHome()
 
         let title = app.descendants(matching: .any)[titleIdentifier]
@@ -35,10 +35,10 @@ final class HomeTitleBoldUITests: XCTestCase {
         XCTAssertTrue(title.exists)
         XCTAssertEqual(title.label, expectedTitle)
 
-        AITaskerCapture.captureScreen(nodeId: "Accueil", action: "Titre de l'accueil affiché en gras")
+        AITaskerCapture.captureScreen(nodeId: "Home", action: "Titre de l'accueil affiché en gras")
     }
 
-    func testTitreDeLAccueilEnGrasAvecGrandeTaille() {
+    func testHomeTitleInBoldWithLargeText() {
         let app = launchHome(extraArguments: [
             "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXL"
         ])
@@ -46,7 +46,7 @@ final class HomeTitleBoldUITests: XCTestCase {
         let title = app.descendants(matching: .any)[titleIdentifier]
         XCTAssertTrue(title.waitForExistence(timeout: timeout))
 
-        AITaskerCapture.captureScreen(nodeId: "AccueilGrandeTaille", action: "Titre en gras avec grande police")
+        AITaskerCapture.captureScreen(nodeId: "HomeLargeText", action: "Titre en gras avec grande police")
     }
 
 }

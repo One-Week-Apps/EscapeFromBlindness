@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3F9A07C2D18E46B5A0E2C9D4 /* AccueilTitresChapitreUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B2E5D1C94A08F36E1D7B0C8 /* AccueilTitresChapitreUITests.swift */; };
+		3F9A07C2D18E46B5A0E2C9D4 /* HomeChapterTitlesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B2E5D1C94A08F36E1D7B0C8 /* HomeChapterTitlesUITests.swift */; };
 		590B24DFBDB3DE4B637F516B /* InterfaceScreenshotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A72B612939A13DA1295019 /* InterfaceScreenshotsUITests.swift */; };
 		5C9A3E7F0B2D614C8E5B9A2D /* LoadLevelGridLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E4D7B1F6C93A25E7D0C4B8F /* LoadLevelGridLayout.swift */; };
 		6CAEFF39AC6A2F9D4852CF54 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23255916EEFAB207F2D7174 /* SceneDelegate.swift */; };
@@ -17,14 +17,14 @@
 		A1E5C0DE0000000000000001 /* AITaskerCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000002 /* AITaskerCapture.swift */; };
 		A1E5C0DE0000000000000003 /* LevelSelectionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000004 /* LevelSelectionUITests.swift */; };
 		A1E5C0DE000000000000000B /* HomeTitleBoldUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE000000000000000C /* HomeTitleBoldUITests.swift */; };
-		A1E5C0DE0000000000000013 /* AccessibiliteVersionEtSousTitreUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000014 /* AccessibiliteVersionEtSousTitreUITests.swift */; };
-		A1E5C0DE0000000000000021 /* InstructionsRejouerHintUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000022 /* InstructionsRejouerHintUITests.swift */; };
-		A1E5C0DE0000000000000023 /* InstructionsRejouerHintTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000024 /* InstructionsRejouerHintTests.swift */; };
+		A1E5C0DE0000000000000013 /* AccessibilityVersionAndSubtitleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000014 /* AccessibilityVersionAndSubtitleUITests.swift */; };
+		A1E5C0DE0000000000000021 /* InstructionsReplayHintUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000022 /* InstructionsReplayHintUITests.swift */; };
+		A1E5C0DE0000000000000023 /* InstructionsReplayHintTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000024 /* InstructionsReplayHintTests.swift */; };
 		A1E5C0DE0000000000000101 /* AppStoreScreenshotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000102 /* AppStoreScreenshotsUITests.swift */; };
 		A1E5C0DE0000000000000103 /* SearchLevelLayoutUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000000104 /* SearchLevelLayoutUITests.swift */; };
-		A1E5C0DE0000000000001013 /* ChoixNiveauVerrouilleVoiceOverUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000001014 /* ChoixNiveauVerrouilleVoiceOverUITests.swift */; };
+		A1E5C0DE0000000000001013 /* LevelChoiceLockedVoiceOverUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E5C0DE0000000000001014 /* LevelChoiceLockedVoiceOverUITests.swift */; };
 		B01D10C10E0000000000000001 /* Luciole-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B01D10C10E0000000000000002 /* Luciole-Bold.ttf */; };
-		B85C0E3A41D69F27C3A8E516 /* ReglagesLienVoiceOverUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7F94D1E6A03B85F9D2C40E /* ReglagesLienVoiceOverUITests.swift */; };
+		B85C0E3A41D69F27C3A8E516 /* SettingsVoiceOverLinkUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7F94D1E6A03B85F9D2C40E /* SettingsVoiceOverLinkUITests.swift */; };
 		D80B2A71241C556100616655 /* InstructionsInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D80B2A70241C556100616655 /* InstructionsInteractor.swift */; };
 		D824CEC92423924400DD52CB /* SoundFileKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = D824CEC82423924400DD52CB /* SoundFileKeys.swift */; };
 		D824CECB242393C700DD52CB /* SoundPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D824CECA242393C700DD52CB /* SoundPlayer.swift */; };
@@ -95,7 +95,7 @@
 		D8F1809723BFE4A2003291D4 /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F1809623BFE4A2003291D4 /* String+Extensions.swift */; };
 		D8F1809923BFE4D3003291D4 /* NSArray+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F1809823BFE4D3003291D4 /* NSArray+Extensions.swift */; };
 		D8F27A7A23FDF2D000C09E1B /* RandomFramesGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F27A7923FDF2D000C09E1B /* RandomFramesGenerator.swift */; };
-		F3A91C6E27B04D58A1E6C2B9 /* NiveauxTuilesAlignementUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D2E8B40C9F71A35E0B4D7C1 /* NiveauxTuilesAlignementUITests.swift */; };
+		F3A91C6E27B04D58A1E6C2B9 /* LevelTilesAlignmentUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D2E8B40C9F71A35E0B4D7C1 /* LevelTilesAlignmentUITests.swift */; };
 		FAC913BD730F4A31B262E1CE /* EscapeFromBlindnessUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B867CE172D9312794687982A /* EscapeFromBlindnessUITests.swift */; };
 		C4D81E2A9F3B47A6B0E5D712 /* InstructionsInteractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E0A7C93D2B14F68A9C3E174 /* InstructionsInteractorTests.swift */; };
 /* End PBXBuildFile section */
@@ -119,22 +119,22 @@
 
 /* Begin PBXFileReference section */
 		0E4D7B1F6C93A25E7D0C4B8F /* LoadLevelGridLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadLevelGridLayout.swift; sourceTree = "<group>"; };
-		2C7F94D1E6A03B85F9D2C40E /* ReglagesLienVoiceOverUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReglagesLienVoiceOverUITests.swift; sourceTree = "<group>"; };
-		6D2E8B40C9F71A35E0B4D7C1 /* NiveauxTuilesAlignementUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NiveauxTuilesAlignementUITests.swift; sourceTree = "<group>"; };
+		2C7F94D1E6A03B85F9D2C40E /* SettingsVoiceOverLinkUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsVoiceOverLinkUITests.swift; sourceTree = "<group>"; };
+		6D2E8B40C9F71A35E0B4D7C1 /* LevelTilesAlignmentUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LevelTilesAlignmentUITests.swift; sourceTree = "<group>"; };
 		77DB6B2A5FD677D379F2D6B6 /* Pods_EscapeFromBlindness.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_EscapeFromBlindness.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		7B2E5D1C94A08F36E1D7B0C8 /* AccueilTitresChapitreUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccueilTitresChapitreUITests.swift; sourceTree = "<group>"; };
+		7B2E5D1C94A08F36E1D7B0C8 /* HomeChapterTitlesUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeChapterTitlesUITests.swift; sourceTree = "<group>"; };
 		821A594FCAB720621099DCB2 /* Pods-EscapeFromBlindness.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EscapeFromBlindness.debug.xcconfig"; path = "Target Support Files/Pods-EscapeFromBlindness/Pods-EscapeFromBlindness.debug.xcconfig"; sourceTree = "<group>"; };
 		9D833785812FEE3E7D989351 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		9E71855914F0F04FF5B7B179 /* Pods-EscapeFromBlindnessTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EscapeFromBlindnessTests.release.xcconfig"; path = "Target Support Files/Pods-EscapeFromBlindnessTests/Pods-EscapeFromBlindnessTests.release.xcconfig"; sourceTree = "<group>"; };
 		A1E5C0DE0000000000000002 /* AITaskerCapture.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AITaskerCapture.swift; sourceTree = "<group>"; };
 		A1E5C0DE0000000000000004 /* LevelSelectionUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LevelSelectionUITests.swift; sourceTree = "<group>"; };
 		A1E5C0DE000000000000000C /* HomeTitleBoldUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeTitleBoldUITests.swift; sourceTree = "<group>"; };
-		A1E5C0DE0000000000000014 /* AccessibiliteVersionEtSousTitreUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccessibiliteVersionEtSousTitreUITests.swift; sourceTree = "<group>"; };
-		A1E5C0DE0000000000000022 /* InstructionsRejouerHintUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InstructionsRejouerHintUITests.swift; sourceTree = "<group>"; };
-		A1E5C0DE0000000000000024 /* InstructionsRejouerHintTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsRejouerHintTests.swift; sourceTree = "<group>"; };
+		A1E5C0DE0000000000000014 /* AccessibilityVersionAndSubtitleUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccessibilityVersionAndSubtitleUITests.swift; sourceTree = "<group>"; };
+		A1E5C0DE0000000000000022 /* InstructionsReplayHintUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InstructionsReplayHintUITests.swift; sourceTree = "<group>"; };
+		A1E5C0DE0000000000000024 /* InstructionsReplayHintTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsReplayHintTests.swift; sourceTree = "<group>"; };
 		A1E5C0DE0000000000000102 /* AppStoreScreenshotsUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppStoreScreenshotsUITests.swift; sourceTree = "<group>"; };
 		A1E5C0DE0000000000000104 /* SearchLevelLayoutUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchLevelLayoutUITests.swift; sourceTree = "<group>"; };
-		A1E5C0DE0000000000001014 /* ChoixNiveauVerrouilleVoiceOverUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChoixNiveauVerrouilleVoiceOverUITests.swift; sourceTree = "<group>"; };
+		A1E5C0DE0000000000001014 /* LevelChoiceLockedVoiceOverUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LevelChoiceLockedVoiceOverUITests.swift; sourceTree = "<group>"; };
 		A94EA5CAC843321CF23D4471 /* Pods-EscapeFromBlindness.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EscapeFromBlindness.release.xcconfig"; path = "Target Support Files/Pods-EscapeFromBlindness/Pods-EscapeFromBlindness.release.xcconfig"; sourceTree = "<group>"; };
 		B01D10C10E0000000000000002 /* Luciole-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Luciole-Bold.ttf"; sourceTree = "<group>"; };
 		B867CE172D9312794687982A /* EscapeFromBlindnessUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EscapeFromBlindnessUITests.swift; sourceTree = "<group>"; };
@@ -287,12 +287,12 @@
 				A1E5C0DE0000000000000102 /* AppStoreScreenshotsUITests.swift */,
 				A1E5C0DE0000000000000104 /* SearchLevelLayoutUITests.swift */,
 				A1E5C0DE000000000000000C /* HomeTitleBoldUITests.swift */,
-				7B2E5D1C94A08F36E1D7B0C8 /* AccueilTitresChapitreUITests.swift */,
-				A1E5C0DE0000000000001014 /* ChoixNiveauVerrouilleVoiceOverUITests.swift */,
-				A1E5C0DE0000000000000022 /* InstructionsRejouerHintUITests.swift */,
-				A1E5C0DE0000000000000014 /* AccessibiliteVersionEtSousTitreUITests.swift */,
-				6D2E8B40C9F71A35E0B4D7C1 /* NiveauxTuilesAlignementUITests.swift */,
-				2C7F94D1E6A03B85F9D2C40E /* ReglagesLienVoiceOverUITests.swift */,
+				7B2E5D1C94A08F36E1D7B0C8 /* HomeChapterTitlesUITests.swift */,
+				A1E5C0DE0000000000001014 /* LevelChoiceLockedVoiceOverUITests.swift */,
+				A1E5C0DE0000000000000022 /* InstructionsReplayHintUITests.swift */,
+				A1E5C0DE0000000000000014 /* AccessibilityVersionAndSubtitleUITests.swift */,
+				6D2E8B40C9F71A35E0B4D7C1 /* LevelTilesAlignmentUITests.swift */,
+				2C7F94D1E6A03B85F9D2C40E /* SettingsVoiceOverLinkUITests.swift */,
 				D3A72B612939A13DA1295019 /* InterfaceScreenshotsUITests.swift */,
 			);
 			name = EscapeFromBlindnessUITests;
@@ -381,7 +381,7 @@
 				D824CECC2423958500DD52CB /* AppCoordinator+SoundsTests.swift */,
 				D84760AA23C14B5A00DF4825 /* LocalLevelFactoryTests.swift */,
 				D88E36F1244EE20100872550 /* LoadLevelViewControllerTests.swift */,
-				A1E5C0DE0000000000000024 /* InstructionsRejouerHintTests.swift */,
+				A1E5C0DE0000000000000024 /* InstructionsReplayHintTests.swift */,
 				5E0A7C93D2B14F68A9C3E174 /* InstructionsInteractorTests.swift */,
 			);
 			path = EscapeFromBlindnessTests;
@@ -768,12 +768,12 @@
 				A1E5C0DE0000000000000101 /* AppStoreScreenshotsUITests.swift in Sources */,
 				A1E5C0DE0000000000000103 /* SearchLevelLayoutUITests.swift in Sources */,
 				A1E5C0DE000000000000000B /* HomeTitleBoldUITests.swift in Sources */,
-				3F9A07C2D18E46B5A0E2C9D4 /* AccueilTitresChapitreUITests.swift in Sources */,
-				A1E5C0DE0000000000001013 /* ChoixNiveauVerrouilleVoiceOverUITests.swift in Sources */,
-				A1E5C0DE0000000000000021 /* InstructionsRejouerHintUITests.swift in Sources */,
-				A1E5C0DE0000000000000013 /* AccessibiliteVersionEtSousTitreUITests.swift in Sources */,
-				F3A91C6E27B04D58A1E6C2B9 /* NiveauxTuilesAlignementUITests.swift in Sources */,
-				B85C0E3A41D69F27C3A8E516 /* ReglagesLienVoiceOverUITests.swift in Sources */,
+				3F9A07C2D18E46B5A0E2C9D4 /* HomeChapterTitlesUITests.swift in Sources */,
+				A1E5C0DE0000000000001013 /* LevelChoiceLockedVoiceOverUITests.swift in Sources */,
+				A1E5C0DE0000000000000021 /* InstructionsReplayHintUITests.swift in Sources */,
+				A1E5C0DE0000000000000013 /* AccessibilityVersionAndSubtitleUITests.swift in Sources */,
+				F3A91C6E27B04D58A1E6C2B9 /* LevelTilesAlignmentUITests.swift in Sources */,
+				B85C0E3A41D69F27C3A8E516 /* SettingsVoiceOverLinkUITests.swift in Sources */,
 				590B24DFBDB3DE4B637F516B /* InterfaceScreenshotsUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -845,7 +845,7 @@
 				D84760AB23C14B5A00DF4825 /* LocalLevelFactoryTests.swift in Sources */,
 				D88B1A7323B4337A008BB85D /* ClosedQuestionLevelViewControllerTests.swift in Sources */,
 				D8C2C10823C0DEBD00F8BE78 /* AppCoordinatorSpy.swift in Sources */,
-				A1E5C0DE0000000000000023 /* InstructionsRejouerHintTests.swift in Sources */,
+				A1E5C0DE0000000000000023 /* InstructionsReplayHintTests.swift in Sources */,
 				C4D81E2A9F3B47A6B0E5D712 /* InstructionsInteractorTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

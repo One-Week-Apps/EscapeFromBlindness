@@ -57,12 +57,12 @@ final class LevelSelectionUITests: XCTestCase {
         return traits & UIAccessibilityTraits.header.rawValue != 0
     }
 
-    func testAfficherLeSousTitreDeSelectionDesNiveaux() {
+    func testShowingTheLevelSelectionSubtitle() {
         let app = launchLevelSelection()
 
         let subtitle = subtitle(in: app)
         XCTAssertTrue(subtitle.waitForExistence(timeout: timeout))
-        AITaskerCapture.captureScreen(nodeId: "SelectionDesNiveaux", action: "Ouverture de l'écran de sélection des niveaux")
+        AITaskerCapture.captureScreen(nodeId: "LevelSelection", action: "Ouverture de l'écran de sélection des niveaux")
 
         XCTAssertTrue(subtitle.exists)
         XCTAssertEqual(subtitle.label, "Choisis ton niveau")
@@ -71,12 +71,12 @@ final class LevelSelectionUITests: XCTestCase {
         }
     }
 
-    func testSousTitreAuDessusDuTitreDuPremierChapitre() {
+    func testSubtitleAboveTheFirstChapterTitle() {
         let app = launchLevelSelection()
 
         let subtitle = subtitle(in: app)
         XCTAssertTrue(subtitle.waitForExistence(timeout: timeout))
-        AITaskerCapture.captureScreen(nodeId: "SelectionDesNiveaux", action: "Écran de sélection affiché")
+        AITaskerCapture.captureScreen(nodeId: "LevelSelection", action: "Écran de sélection affiché")
 
         let chapterTitle = firstChapterTitle(in: app)
         let firstCell = firstCell(in: app)
@@ -87,20 +87,20 @@ final class LevelSelectionUITests: XCTestCase {
         let window = app.windows.firstMatch.frame
         XCTAssertGreaterThan(subtitle.frame.height, 0)
         XCTAssertTrue(window.contains(subtitle.frame))
-        AITaskerCapture.captureScreen(nodeId: "SousTitreEtChapitre1", action: "Sous-titre, titre du chapitre 1 et grille visibles dans l'ordre")
+        AITaskerCapture.captureScreen(nodeId: "SubtitleAndChapter1", action: "Sous-titre, titre du chapitre 1 et grille visibles dans l'ordre")
     }
 
-    func testSousTitreEnAnglais() {
+    func testSubtitleInEnglish() {
         let app = launchLevelSelection(language: ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"])
 
         let subtitle = subtitle(in: app)
         XCTAssertTrue(subtitle.waitForExistence(timeout: timeout))
 
         XCTAssertEqual(subtitle.label, "Choose your level")
-        AITaskerCapture.captureScreen(nodeId: "SelectionDesNiveauxEN", action: "Écran de sélection en anglais")
+        AITaskerCapture.captureScreen(nodeId: "LevelSelectionEnglish", action: "Écran de sélection en anglais")
     }
 
-    func testSousTitreAvecGrandeTaillePolice() {
+    func testSubtitleWithLargeText() {
         let app = launchLevelSelection(extraArguments: [
             "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"
         ])
@@ -113,7 +113,7 @@ final class LevelSelectionUITests: XCTestCase {
         XCTAssertTrue(chapterTitle.waitForExistence(timeout: timeout))
         XCTAssertTrue(firstCell.waitForExistence(timeout: timeout))
         assertVerticalOrder(subtitle: subtitle, chapterTitle: chapterTitle, firstCell: firstCell)
-        AITaskerCapture.captureScreen(nodeId: "SelectionDesNiveauxGrandTexte", action: "Écran de sélection en grande taille de police")
+        AITaskerCapture.captureScreen(nodeId: "LevelSelectionLargeText", action: "Écran de sélection en grande taille de police")
     }
 
 }

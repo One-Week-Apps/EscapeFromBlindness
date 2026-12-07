@@ -5,7 +5,7 @@
 
 import XCTest
 
-final class AccessibiliteVersionEtSousTitreUITests: XCTestCase {
+final class AccessibilityVersionAndSubtitleUITests: XCTestCase {
 
     private let timeout: TimeInterval = 10
     private let subtitleIdentifier = "levelSelectionSubtitle"
@@ -29,7 +29,7 @@ final class AccessibiliteVersionEtSousTitreUITests: XCTestCase {
     }
 
     // The version number left the home screen (#10): only the loading screen subtitle remains to check.
-    func testLireLeSousTitreDuChargement() {
+    func testReadingTheLoadingSubtitle() {
         let app = launchHome()
 
         // Tapping level 1 opens the level; its "Menu" button goes back to the level loading screen.
@@ -43,7 +43,7 @@ final class AccessibiliteVersionEtSousTitreUITests: XCTestCase {
 
         let subtitle = app.descendants(matching: .any)[subtitleIdentifier]
         XCTAssertTrue(subtitle.waitForExistence(timeout: timeout))
-        AITaskerCapture.captureScreen(nodeId: "ChargementNiveau", action: "Sous-titre de l'écran de chargement de niveau présent")
+        AITaskerCapture.captureScreen(nodeId: "LevelLoading", action: "Sous-titre de l'écran de chargement de niveau présent")
     }
 
 }

@@ -5,18 +5,17 @@
 
 import XCTest
 
-final class ChoixNiveauVerrouilleVoiceOverUITests: XCTestCase {
+final class LevelChoiceLockedLevelUITests: XCTestCase {
 
-    private let timeout: TimeInterval = 5
+    private let timeout: TimeInterval = 10
     /// `-UITestChoixNiveau` opens the screen with level 1 of chapter 1 in progress: level 3 is locked.
-    private let unlockedLevelIdentifier = "levelSelection.level.1.1"
     private let lockedLevelIdentifier = "levelSelection.level.1.3"
 
     override func setUp() {
         continueAfterFailure = false
     }
 
-    func testNiveauVerrouilleLuVerrouille() {
+    func testALockedLevelIsAnnouncedWithItsName() {
         let app = XCUIApplication()
         app.launchArguments = ["-UITestChoixNiveau", "-AppleLanguages", "(fr)", "-AppleLocale", "fr_FR"]
         app.launch()
@@ -24,18 +23,12 @@ final class ChoixNiveauVerrouilleVoiceOverUITests: XCTestCase {
         let lockedLevel = app.descendants(matching: .any)[lockedLevelIdentifier]
         XCTAssertTrue(lockedLevel.waitForExistence(timeout: timeout))
 
-        XCTAssertEqual(lockedLevel.identifier, lockedLevelIdentifier)
-        XCTAssertTrue(lockedLevel.label.contains("verrouillé"), lockedLevel.label)
         XCTAssertEqual(lockedLevel.label, "Niveau 3, verrouillé")
-        XCTAssertNotEqual(lockedLevel.elementType, .button)
+        XCTAssertTrue((lockedLevel.value as? String)?.isEmpty ?? true)
+        XCTAssertEqual(lockedLevel.elementType, .staticText)
         XCTAssertFalse(app.buttons[lockedLevelIdentifier].exists)
 
-        let unlockedLevel = app.buttons[unlockedLevelIdentifier]
-        XCTAssertTrue(unlockedLevel.exists)
-        XCTAssertEqual(unlockedLevel.label, "continuer Niveau 1 Chapitre 1")
-        XCTAssertFalse(unlockedLevel.label.contains("verrouillé"))
-
-        AITaskerCapture.captureScreen(nodeId: "ChoixNiveau", action: "Écran des niveaux affiché avec un niveau verrouillé")
+        AITaskerCapture.captureScreen(nodeId: "LevelChoice", action: "Niveau verrouillé affiché")
     }
 
 }
